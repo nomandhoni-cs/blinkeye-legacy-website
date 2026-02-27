@@ -48,8 +48,7 @@ async function getData(tag_name: string) {
     {
       headers: {
         Authorization: `Bearer ${process.env.BLINK_EYE_WEBSITE_TOKEN}`,
-      },
-      next: { revalidate: 3600 },
+      }
     }
   );
 
